@@ -1,0 +1,142 @@
+{
+  "standard": "29 CFR 1910.1200 (OSHA HazCom 2024)",
+  "pictogramOrder": [
+    "GHS01",
+    "GHS02",
+    "GHS03",
+    "GHS04",
+    "GHS05",
+    "GHS06",
+    "GHS07",
+    "GHS08",
+    "GHS09"
+  ],
+  "signalWordPriority": {
+    "none": 0,
+    "warning": 1,
+    "danger": 2
+  },
+  "signalWordLabels": {
+    "none": "No Signal Word",
+    "warning": "WARNING",
+    "danger": "DANGER"
+  },
+  "pRecommendedMax": 6,
+  "pPhaseOrder": [
+    {
+      "phase": "prevention",
+      "label": "Prevention"
+    },
+    {
+      "phase": "response",
+      "label": "Response"
+    },
+    {
+      "phase": "storage",
+      "label": "Storage"
+    },
+    {
+      "phase": "disposal",
+      "label": "Disposal"
+    }
+  ],
+  "healthPrecedenceRules": [
+    {
+      "id": "rule-ghs06-suppresses-ghs07",
+      "title": "Skull & Crossbones (GHS06) suppresses Acute Toxicity Cat. 4 (GHS07)",
+      "citation": "29 CFR 1910.1200 App. C.2.1.2",
+      "triggerRoles": [
+        "ghs06-acute-high"
+      ],
+      "suppressedTargetRoles": [
+        "ghs07-acute-4"
+      ]
+    },
+    {
+      "id": "rule-ghs05-corr-suppresses-ghs07-irrit",
+      "title": "Skin/Eye Corrosion (GHS05) suppresses Skin/Eye Irritation (GHS07)",
+      "citation": "29 CFR 1910.1200 App. C.2.1.2",
+      "triggerRoles": [
+        "ghs05-skin-eye-corr"
+      ],
+      "suppressedTargetRoles": [
+        "ghs07-skin-eye-irrit"
+      ]
+    },
+    {
+      "id": "rule-ghs08-resp-suppresses-ghs07-sens-irrit",
+      "title": "Respiratory Sensitization (GHS08) suppresses Skin Sensitization & Irritation (GHS07)",
+      "citation": "29 CFR 1910.1200 App. C.2.1.2",
+      "triggerRoles": [
+        "ghs08-resp-sens"
+      ],
+      "suppressedTargetRoles": [
+        "ghs07-skin-sens",
+        "ghs07-skin-eye-irrit"
+      ]
+    }
+  ],
+  "hCodeDeduplication": [
+    {
+      "keep": "H314",
+      "omit": [
+        "H315",
+        "H318",
+        "H319"
+      ],
+      "display": "H314 (severe skin burns & eye damage) supersedes H315/H318/H319"
+    },
+    {
+      "keep": "H318",
+      "omit": [
+        "H319"
+      ],
+      "display": "H318 (serious eye damage) supersedes H319 (eye irritation)"
+    },
+    {
+      "keep": "H224",
+      "omit": [
+        "H225",
+        "H226"
+      ],
+      "display": "H224 (extremely flammable liquid) supersedes H225/H226"
+    },
+    {
+      "keep": "H225",
+      "omit": [
+        "H226"
+      ],
+      "display": "H225 (highly flammable liquid) supersedes H226"
+    }
+  ],
+  "deadlines": [
+    {
+      "isoDate": "2026-05-19",
+      "date": "May 19, 2026",
+      "scope": "Substances — Manufacturers, Importers & Distributors"
+    },
+    {
+      "isoDate": "2026-11-20",
+      "date": "Nov 20, 2026",
+      "scope": "Substances — Employers (Workplace Labeling & Training)"
+    },
+    {
+      "isoDate": "2027-11-19",
+      "date": "Nov 19, 2027",
+      "scope": "Mixtures — Manufacturers, Importers & Distributors"
+    },
+    {
+      "isoDate": "2028-05-19",
+      "date": "May 19, 2028",
+      "scope": "Mixtures — Employers (Workplace Labeling & Training)"
+    }
+  ],
+  "smallContainer": {
+    "prerequisite": "Applies ONLY when the manufacturer, importer, or distributor can demonstrate that pull-out labels, fold-back labels, or tags are not feasible under 29 CFR 1910.1200(f)(12).",
+    "inner100mlStatement": "Full label information is provided on the immediate outer package.",
+    "inner3mlNote": "Applies only when any full or reduced label interferes with normal use of the <=3 mL container; minimum required on vial is the Product Identifier.",
+    "outerStorageStatement": "Small container(s) inside must be stored in this immediate outer package bearing the complete label when not in use."
+  },
+  "ghs09OshaNotice": "GHS09 (Environment) is non-mandatory under US OSHA 29 CFR 1910.1200 (optional for DOT, EPA, or international shipping alignment).",
+  "disclaimer": "Client-side prepress formatting tool only. Does not replace qualified SDS hazard classification or legal compliance review."
+}

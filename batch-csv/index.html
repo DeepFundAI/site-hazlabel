@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none';">
+  <title>Batch CSV GHS Labels for Avery 5163/5164 & 4x6 Thermal | HazLabel</title>
+  <meta name="description" content="Convert up to 100 chemical CSV rows locally into print-ready US Letter Avery 5163, Avery 5164, or multi-page 4x6 thermal GHS label PDFs with zero uploads.">
+  <link rel="canonical" href="https://hazlabel.deepfundai.com/batch-csv/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Batch CSV GHS Labels for Avery 5163/5164 & 4x6 Thermal | HazLabel">
+  <meta property="og:description" content="Convert up to 100 chemical CSV rows locally into print-ready US Letter Avery 5163, Avery 5164, or multi-page 4x6 thermal GHS label PDFs with zero uploads.">
+  <meta property="og:url" content="https://hazlabel.deepfundai.com/batch-csv/">
+  <meta property="og:image" content="https://hazlabel.deepfundai.com/og-cover.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Batch CSV GHS Labels for Avery 5163/5164 & 4x6 Thermal | HazLabel">
+  <meta name="twitter:description" content="Convert up to 100 chemical CSV rows locally into print-ready US Letter Avery 5163, Avery 5164, or multi-page 4x6 thermal GHS label PDFs with zero uploads.">
+  <meta name="twitter:image" content="https://hazlabel.deepfundai.com/og-cover.jpg">
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  <link rel="stylesheet" href="../css/hazlabel.css?v=1.0.1">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"HazLabel Local","applicationCategory":"BusinessApplication","operatingSystem":"Web","softwareVersion":"1.0.1","url":"https://hazlabel.deepfundai.com/batch-csv/","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Convert up to 100 chemical CSV rows locally into print-ready US Letter Avery 5163, Avery 5164, or multi-page 4x6 thermal GHS label PDFs with zero uploads."}</script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand-wrap" href="../">
+        <span class="brand-mark">HL</span>
+        <span>
+          <span class="brand-title">HazLabel Local</span>
+          <span class="brand-sub">US OSHA HazCom 2024 Prepress Workbench</span>
+        </span>
+      </a>
+      <nav class="nav-pills" aria-label="Primary Navigation">
+        <a class="nav-pill" href="../">Label Workbench</a>
+        <a class="nav-pill active" href="../batch-csv/">Batch CSV Studio</a>
+        <a class="nav-pill" href="../hazcom-2024-guide/">HazCom 2024 Guide</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page-wrap">
+    <div class="disclaimer-strip" role="note">Compliance Boundary: Client-side prepress formatting tool only. Does not replace qualified SDS hazard classification or legal compliance review.</div>
+
+    <section class="hero-banner">
+      <div>
+        <h1>Batch CSV to Avery 5163 / 5164 &amp; 4"×6" Thermal Roll Studio</h1>
+        <p>Convert up to 100 chemical rows free and 100% offline. Formula-safe CSV export, strict dirty-state validation lock, exact US print geometry.</p>
+      </div>
+      <div class="badge-row">
+        <span class="badge ok">Up to 100 Rows Free</span>
+        <span class="badge">Avery 5163 (10-Up)</span>
+        <span class="badge">Avery 5164 (6-Up)</span>
+        <span class="badge">4"×6" Thermal Roll</span>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2 class="card-title">1. Load Sample Dataset, Upload CSV, or Edit Inline</h2>
+      <div id="csv-sample-chips" class="chip-group"></div>
+      <div class="chip-group mt-10">
+        <button type="button" id="btn-download-template" class="btn">Download Safe CSV Template</button>
+        <label class="btn file-btn">Upload Local .csv File<input id="inp-upload-csv" type="file" accept=".csv,text/csv"></label>
+        <div id="batch-frame-chips" class="chip-group">
+          <button type="button" class="chip active" data-frame="red">Red Border (#D91E18)</button>
+          <button type="button" class="chip" data-frame="black">Thermal Black (#111827)</button>
+        </div>
+      </div>
+      <label class="field mt-10"><span>Batch CSV Input <span class="muted-txt">(Header: <code class="inline-code">product_name, cas, mode, hazard_ids, supplier, address, phone, copies</code>)</span></span>
+        <textarea id="csv-textarea" class="csv-box" spellcheck="false"></textarea>
+      </label>
+      <div class="chip-group mt-10">
+        <button type="button" id="btn-parse-csv" class="btn btn-dark">Validate &amp; Parse CSV</button>
+        <button type="button" id="btn-batch-5163" class="btn btn-primary" disabled>Export Avery 5163 PDF (10-Up US Letter)</button>
+        <button type="button" id="btn-batch-5164" class="btn btn-primary" disabled>Export Avery 5164 PDF (6-Up US Letter)</button>
+        <button type="button" id="btn-batch-4x6" class="btn btn-primary" disabled>Export 4"×6" Thermal Roll PDF</button>
+      </div>
+      <div id="batch-state-banner" class="status-line mt-10">Validating default dataset...</div>
+      <div id="batch-diagnostics" class="mt-8"></div>
+      <div id="batch-export-status" class="muted-txt mt-8"></div>
+    </section>
+
+    <section class="card">
+      <h2 class="card-title">2. Validated Summary &amp; First-Label Prepress Previews</h2>
+      <div id="batch-summary"></div>
+      <div id="batch-preview-grid" class="dual-preview-grid mt-10"></div>
+      <div id="batch-table-wrap" class="mt-12"></div>
+    </section>
+  </main>
+
+  <footer class="footer-bar">
+    <div class="footer-disclaimer">Client-side prepress formatting tool only. Does not replace qualified SDS hazard classification or legal compliance review.</div>
+    <div>HazLabel Local v1.0.1 · 100% Client-Side · Zero SDS Upload · Zero Login · Zero Cookies · Support: support@deepfundai.com</div>
+  </footer>
+  <script type="module" src="../js/app-batch.mjs?v=1.0.1"></script>
+</body>
+</html>

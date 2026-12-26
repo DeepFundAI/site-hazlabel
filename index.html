@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none';">
+  <title>HazLabel Local | OSHA HazCom 2024 GHS & Small-Container Labels</title>
+  <meta name="description" content="100% client-side OSHA HazCom 2024 GHS label generator with (f)(12) dual-layer small container pairing, CSV batch Avery 5163/5164 & 4x6 thermal PDF export.">
+  <link rel="canonical" href="https://hazlabel.deepfundai.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="HazLabel Local | OSHA HazCom 2024 GHS & Small-Container Labels">
+  <meta property="og:description" content="100% client-side OSHA HazCom 2024 GHS label generator with (f)(12) dual-layer small container pairing, CSV batch Avery 5163/5164 & 4x6 thermal PDF export.">
+  <meta property="og:url" content="https://hazlabel.deepfundai.com/">
+  <meta property="og:image" content="https://hazlabel.deepfundai.com/og-cover.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="HazLabel Local | OSHA HazCom 2024 GHS & Small-Container Labels">
+  <meta name="twitter:description" content="100% client-side OSHA HazCom 2024 GHS label generator with (f)(12) dual-layer small container pairing, CSV batch Avery 5163/5164 & 4x6 thermal PDF export.">
+  <meta name="twitter:image" content="https://hazlabel.deepfundai.com/og-cover.jpg">
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+  <link rel="stylesheet" href="./css/hazlabel.css?v=1.0.1">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"HazLabel Local","applicationCategory":"BusinessApplication","operatingSystem":"Web","softwareVersion":"1.0.1","url":"https://hazlabel.deepfundai.com/","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"100% client-side OSHA HazCom 2024 GHS label generator with (f)(12) dual-layer small container pairing, CSV batch Avery 5163/5164 & 4x6 thermal PDF export."}</script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand-wrap" href="./">
+        <span class="brand-mark">HL</span>
+        <span>
+          <span class="brand-title">HazLabel Local</span>
+          <span class="brand-sub">US OSHA HazCom 2024 Prepress Workbench</span>
+        </span>
+      </a>
+      <nav class="nav-pills" aria-label="Primary Navigation">
+        <a class="nav-pill active" href="./">Label Workbench</a>
+        <a class="nav-pill" href="./batch-csv/">Batch CSV Studio</a>
+        <a class="nav-pill" href="./hazcom-2024-guide/">HazCom 2024 Guide</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page-wrap">
+    <div class="disclaimer-strip" role="note">Compliance Boundary: Client-side prepress formatting tool only. Does not replace qualified SDS hazard classification or legal compliance review.</div>
+
+    <section class="hero-banner">
+      <div>
+        <h1>OSHA HazCom 2024 &amp; (f)(12) Small-Container Label Workbench</h1>
+        <p>100% Client-Side · Zero SDS Upload · Auto-linked inner small containers + immediate outer package labels for US Letter &amp; 4"×6" Thermal.</p>
+      </div>
+      <div class="badge-row">
+        <span class="badge ok">100% Client-Side · Zero SDS Upload</span>
+        <span class="badge">US Letter (612×792 pt)</span>
+        <span class="badge">4"×6" Thermal (288×432 pt)</span>
+      </div>
+    </section>
+
+    <div class="grid-main">
+      <div>
+        <section class="card">
+          <h2 class="card-title">1. Label Mode &amp; Quick US Chemical Presets</h2>
+          <div class="sub-label">Container Mode (29 CFR 1910.1200)</div>
+          <div id="mode-chips" class="chip-group">
+            <button type="button" class="chip" data-mode="full-f1">Full (f)(1) Label</button>
+            <button type="button" class="chip" data-mode="small-100ml">&le;100 mL + Outer Box</button>
+            <button type="button" class="chip" data-mode="small-3ml">&le;3 mL Vial + Outer Box</button>
+          </div>
+          <div id="f12-prereq-box" class="prereq-box mt-10" style="display:none;"></div>
+          <div class="sub-label mt-10">12 Real-World US Lab &amp; Industrial Presets</div>
+          <div id="preset-chips" class="chip-group"></div>
+        </section>
+
+        <section class="card">
+          <h2 class="card-title">2. Product Identifier &amp; US Responsible Party</h2>
+          <div class="form-grid">
+            <label class="field">Product Identifier *<input id="inp-name" type="text" placeholder="e.g., Acetone, ACS Reagent Grade"></label>
+            <label class="field">CAS Registry Number<input id="inp-cas" type="text" placeholder="e.g., 67-64-1"></label>
+            <label class="field">Manufacturer / Importer / Distributor<input id="inp-supplier" type="text" placeholder="Company Name"></label>
+            <label class="field">US Contact / Emergency Phone *<input id="inp-phone" type="text" placeholder="+1 (800) 555-0199"></label>
+          </div>
+          <label class="field mt-10">US Street Address<input id="inp-address" type="text" placeholder="1200 Industrial Pkwy, Houston, TX 77032"></label>
+        </section>
+
+        <section class="card">
+          <h2 class="card-title">3. OSHA Hazard Classes &amp; H/P Statements</h2>
+          <div id="hazard-groups"></div>
+          <div class="sub-label mt-10">Active Hazard Statements (H-Codes)</div>
+          <div id="active-h-list" class="pill-wrap"></div>
+          <div class="inline-add mt-8">
+            <select id="sel-add-h" aria-label="Add H-statement"></select>
+            <button type="button" id="btn-add-h" class="btn btn-sm">Add H</button>
+          </div>
+          <div class="sub-label mt-10">Active Precautionary Statements (P-Codes)</div>
+          <div id="active-p-list" class="pill-wrap"></div>
+          <div class="inline-add mt-8">
+            <select id="sel-add-p" aria-label="Add P-statement"></select>
+            <button type="button" id="btn-add-p" class="btn btn-sm">Add P</button>
+          </div>
+        </section>
+
+        <section class="card">
+          <h2 class="card-title">4. Print Format &amp; Frame Style</h2>
+          <div class="sub-label">US Physical Print Template (Full Mode) <span id="tpl-disabled-note" class="muted-txt"></span></div>
+          <div id="tpl-chips" class="chip-group"></div>
+          <div class="sub-label mt-10">Pictogram Border Color</div>
+          <div id="frame-chips" class="chip-group">
+            <button type="button" class="chip" data-frame="red">OSHA Red Diamond (#D91E18)</button>
+            <button type="button" class="chip" data-frame="black">Thermal Monochrome Black (#111827)</button>
+          </div>
+          <label class="check-label mt-10"><input id="chk-show-codes" type="checkbox" checked> Show H/P reference codes on label text</label>
+        </section>
+      </div>
+
+      <div class="sticky-col">
+        <section class="card">
+          <h2 class="card-title">Live WYSIWYG Prepress Preview</h2>
+          <div id="svg-preview-box" class="svg-stage"></div>
+          <div id="body-clipped-alert" class="overflow-alert-box mt-10" style="display:none;" role="alert"></div>
+          <div class="export-grid mt-12">
+            <button type="button" id="btn-export-pdf" class="btn btn-primary span-full">Download Dual-Layer US Letter PDF</button>
+            <button type="button" id="btn-export-svg" class="btn">Download Inner Vector SVG</button>
+            <button type="button" id="btn-export-outer-svg" class="btn">Download Outer Vector SVG</button>
+            <button type="button" id="btn-export-png" class="btn">Download Inner 300 DPI PNG</button>
+            <button type="button" id="btn-export-outer-png" class="btn">Download Outer 300 DPI PNG</button>
+            <button type="button" id="btn-export-json" class="btn">Export JSON Backup</button>
+            <label class="btn file-btn">Import JSON Backup<input id="inp-import-json" type="file" accept=".json,application/json"></label>
+          </div>
+          <div id="export-status" class="status-line mt-10">Ready. All rendering and PDF synthesis run 100% locally in your browser.</div>
+          <div class="roadmap-note">Local Roadmap Note: Free local edition includes full dual-layer PDFs and up to 100 CSV rows. Offline custom branding packs are planned for a future release (no account or payment required here).</div>
+        </section>
+
+        <section class="card">
+          <h2 class="card-title">OSHA Precedence Trace &amp; Compliance Checks</h2>
+          <div class="sub-label">29 CFR 1910.1200 Appendix C.2.1 Pictogram Precedence</div>
+          <ul id="precedence-trace" class="trace-list"></ul>
+          <div class="sub-label mt-10">Field &amp; Regulatory Checks</div>
+          <ul id="compliance-alerts" class="alert-list"></ul>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer-bar">
+    <div class="footer-disclaimer">Client-side prepress formatting tool only. Does not replace qualified SDS hazard classification or legal compliance review.</div>
+    <div>HazLabel Local v1.0.1 · 100% Client-Side · Zero SDS Upload · Zero Login · Zero Cookies · Support: support@deepfundai.com</div>
+  </footer>
+  <script type="module" src="./js/app-main.mjs?v=1.0.1"></script>
+</body>
+</html>

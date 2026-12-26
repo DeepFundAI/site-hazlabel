@@ -1,0 +1,197 @@
+{
+  "presets": [
+    {
+      "id": "acetone",
+      "label": "Acetone (ACS)",
+      "productName": "Acetone, ACS Reagent Grade (>=99.5%)",
+      "cas": "67-64-1",
+      "supplier": "Apex Chemical Supply Co.",
+      "address": "1200 Industrial Pkwy, Houston, TX 77032",
+      "phone": "+1 (800) 555-0199",
+      "hazardIds": [
+        "flam-liq-2",
+        "eye-irrit-2a",
+        "stot-se-3-narc"
+      ],
+      "mode": "small-100ml",
+      "templateId": "avery-5164"
+    },
+    {
+      "id": "hcl-37",
+      "label": "Hydrochloric Acid 37%",
+      "productName": "Hydrochloric Acid 37% (Muriatic Acid)",
+      "cas": "7647-01-0",
+      "supplier": "Apex Chemical Supply Co.",
+      "address": "1200 Industrial Pkwy, Houston, TX 77032",
+      "phone": "+1 (800) 555-0199",
+      "hazardIds": [
+        "metal-corr-1",
+        "skin-corr-1",
+        "stot-se-3-resp"
+      ],
+      "mode": "full-f1",
+      "templateId": "avery-5164"
+    },
+    {
+      "id": "h2so4-98",
+      "label": "Sulfuric Acid 98%",
+      "productName": "Sulfuric Acid, Concentrated 98%",
+      "cas": "7664-93-9",
+      "supplier": "Apex Chemical Supply Co.",
+      "address": "1200 Industrial Pkwy, Houston, TX 77032",
+      "phone": "+1 (800) 555-0199",
+      "hazardIds": [
+        "metal-corr-1",
+        "skin-corr-1"
+      ],
+      "mode": "full-f1",
+      "templateId": "avery-5164"
+    },
+    {
+      "id": "methanol",
+      "label": "Methanol (Anhydrous)",
+      "productName": "Methanol, Anhydrous HPLC Grade",
+      "cas": "67-56-1",
+      "supplier": "Apex Chemical Supply Co.",
+      "address": "1200 Industrial Pkwy, Houston, TX 77032",
+      "phone": "+1 (800) 555-0199",
+      "hazardIds": [
+        "flam-liq-2",
+        "acute-tox-3",
+        "stot-se-1",
+        "eye-irrit-2a"
+      ],
+      "mode": "small-100ml",
+      "templateId": "avery-5164"
+    },
+    {
+      "id": "naoh",
+      "label": "Sodium Hydroxide",
+      "productName": "Sodium Hydroxide Pellets (Caustic Soda)",
+      "cas": "1310-73-2",
+      "supplier": "Apex Chemical Supply Co.",
+      "address": "1200 Industrial Pkwy, Houston, TX 77032",
+      "phone": "+1 (800) 555-0199",
+      "hazardIds": [
+        "metal-corr-1",
+        "skin-corr-1"
+      ],
+      "mode": "full-f1",
+      "templateId": "avery-5163"
+    },
+    {
+      "id": "naocl-12",
+      "label": "Sodium Hypochlorite 12.5%",
+      "productName": "Sodium Hypochlorite Solution 12.5%",
+      "cas": "7681-52-9",
+      "supplier": "Apex Chemical Supply Co.",
+      "address": "1200 Industrial Pkwy, Houston, TX 77032",
+      "phone": "+1 (800) 555-0199",
+      "hazardIds": [
+        "metal-corr-1",
+        "skin-corr-1",
+        "aq-chron-1"
+      ],
+      "mode": "full-f1",
+      "templateId": "avery-5164"
+    },
+    {
+      "id": "ipa-70",
+      "label": "Isopropyl Alcohol 70%",
+      "productName": "Isopropyl Alcohol 70% v/v Solution",
+      "cas": "67-63-0",
+      "supplier": "Apex Chemical Supply Co.",
+      "address": "1200 Industrial Pkwy, Houston, TX 77032",
+      "phone": "+1 (800) 555-0199",
+      "hazardIds": [
+        "flam-liq-2",
+        "eye-irrit-2a",
+        "stot-se-3-narc"
+      ],
+      "mode": "small-100ml",
+      "templateId": "avery-5163"
+    },
+    {
+      "id": "h2o2-30",
+      "label": "Hydrogen Peroxide 30%",
+      "productName": "Hydrogen Peroxide 30% Aqueous Solution",
+      "cas": "7722-84-1",
+      "supplier": "Apex Chemical Supply Co.",
+      "address": "1200 Industrial Pkwy, Houston, TX 77032",
+      "phone": "+1 (800) 555-0199",
+      "hazardIds": [
+        "ox-liq-2",
+        "acute-tox-4-oral",
+        "eye-dam-1"
+      ],
+      "mode": "full-f1",
+      "templateId": "avery-5164"
+    },
+    {
+      "id": "toluene",
+      "label": "Toluene (Reagent)",
+      "productName": "Toluene, ACS Reagent Grade",
+      "cas": "108-88-3",
+      "supplier": "Apex Chemical Supply Co.",
+      "address": "1200 Industrial Pkwy, Houston, TX 77032",
+      "phone": "+1 (800) 555-0199",
+      "hazardIds": [
+        "flam-liq-2",
+        "skin-irrit-2",
+        "repro-2",
+        "stot-se-3-narc",
+        "stot-re-2",
+        "asp-tox-1"
+      ],
+      "mode": "full-f1",
+      "templateId": "thermal-4x6"
+    },
+    {
+      "id": "xylene",
+      "label": "Xylene Mixed Isomers",
+      "productName": "Xylene, Mixed Isomers Histological Grade",
+      "cas": "1330-20-7",
+      "supplier": "Apex Chemical Supply Co.",
+      "address": "1200 Industrial Pkwy, Houston, TX 77032",
+      "phone": "+1 (800) 555-0199",
+      "hazardIds": [
+        "flam-liq-3",
+        "acute-tox-4-inh",
+        "skin-irrit-2",
+        "asp-tox-1"
+      ],
+      "mode": "full-f1",
+      "templateId": "avery-5164"
+    },
+    {
+      "id": "ethanol-95",
+      "label": "Ethanol 95%",
+      "productName": "Ethyl Alcohol 190 Proof (95% Denatured)",
+      "cas": "64-17-5",
+      "supplier": "Apex Chemical Supply Co.",
+      "address": "1200 Industrial Pkwy, Houston, TX 77032",
+      "phone": "+1 (800) 555-0199",
+      "hazardIds": [
+        "flam-liq-2",
+        "eye-irrit-2a"
+      ],
+      "mode": "small-3ml",
+      "templateId": "avery-5163"
+    },
+    {
+      "id": "acetic-glacial",
+      "label": "Acetic Acid Glacial",
+      "productName": "Acetic Acid, Glacial >=99.7%",
+      "cas": "64-19-7",
+      "supplier": "Apex Chemical Supply Co.",
+      "address": "1200 Industrial Pkwy, Houston, TX 77032",
+      "phone": "+1 (800) 555-0199",
+      "hazardIds": [
+        "flam-liq-3",
+        "skin-corr-1"
+      ],
+      "mode": "full-f1",
+      "templateId": "avery-5164"
+    }
+  ]
+}

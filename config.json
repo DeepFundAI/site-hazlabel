@@ -1,0 +1,11 @@
+{
+  "appName": "HazLabel Local",
+  "version": "1.0.1",
+  "salesEnabled": false,
+  "checkoutEnabled": false,
+  "freeCsvRowLimit": 100,
+  "standards": [
+    "29 CFR 1910.1200 (OSHA HazCom 2024)"
+  ],
+  "disclaimer": "Client-side prepress formatting tool only. Does not replace qualified SDS hazard classification or legal compliance review."
+}
